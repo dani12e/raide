@@ -215,7 +215,7 @@ const Hero: React.FC = () => {
               productivity.
             </li>
             <li>
-              MotorHub (In Development): Full vehicle marketplace with secure auth, image uploads,
+              MotorHub (In Development): Full vehicle marketplace with secure auths, image uploads,
               filtering, and admin panel.
             </li>
             <li>Notepad Web App (React + Java): Deployed on Render/Vercel.</li>
